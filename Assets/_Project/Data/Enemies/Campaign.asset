@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb0d7a5529ec26c4b8cdf12b1c26d523, type: 3}
+  m_Name: Campaign
+  m_EditorClassIdentifier: Assembly-CSharp::DeadRoute.SpawnManager
+  monsters:
+  - {fileID: 11400000, guid: c6785f21fe8ccf946903ecc0a1eaa495, type: 2}
+  - {fileID: 11400000, guid: 7423b62b7794a9e49ab8060ee3142597, type: 2}
+  - {fileID: 11400000, guid: 3ff032a1887aa00448e8ba4323f64aed, type: 2}
+  - {fileID: 11400000, guid: ce825f001d5dfbe409b278ecca21917f, type: 2}
+  - {fileID: 11400000, guid: ab117e3a350f9634180001f88cb45d24, type: 2}
+  - {fileID: 11400000, guid: 05fd10e7c95c53042b8a89974369bd91, type: 2}
+  boss: {fileID: 11400000, guid: 67754fe38197bbe4fa40ef5c57a9f270, type: 2}
+  healthScale: 1
+  speedScale: 1
+  cooldownScale: 1
+  windupScale: 1
+  maxActive: 6
+  simultaneous: 2
+  waves:
+  - count: 3
+    specialChance: 0
+    maxSpecial: 0
+    health: 1
+    speed: 1
+    damage: 1
+  - count: 4
+    specialChance: 0.45
+    maxSpecial: 1
+    health: 1.085
+    speed: 1.07
+    damage: 1.09
+  - count: 5
+    specialChance: 0.55
+    maxSpecial: 2
+    health: 1.17
+    speed: 1.14
+    damage: 1.1800001
+  - count: 6
+    specialChance: 0.65
+    maxSpecial: 3
+    health: 1.255
+    speed: 1.21
+    damage: 1.27
+  - count: 7
+    specialChance: 0.72
+    maxSpecial: 4
+    health: 1.34
+    speed: 1.28
+    damage: 1.36
+  - count: 8
+    specialChance: 0.8
+    maxSpecial: 5
+    health: 1.425
+    speed: 1.35
+    damage: 1.45

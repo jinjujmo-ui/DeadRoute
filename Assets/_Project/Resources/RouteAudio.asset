@@ -1,0 +1,509 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed7969f73b4e1e847ada4a37a7cb1085, type: 3}
+  m_Name: RouteAudio
+  m_EditorClassIdentifier: Assembly-CSharp::DeadRoute.AudioBank
+  mixer: {fileID: 24100000, guid: f18196ef8b95d9b4c8b4c79a08e5ab27, type: 2}
+  sounds:
+  - cue: 0
+    clips:
+    - {fileID: 8300000, guid: a80c22a7192259c4bac82f64587bd71c, type: 3}
+    bus: 3
+    volume: 0.23
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 1
+    clips:
+    - {fileID: 8300000, guid: b129724f69c313549a96bdac2d953866, type: 3}
+    bus: 3
+    volume: 0.3
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 2
+    clips:
+    - {fileID: 8300000, guid: 5b5c2a0c9fb02ff4b8f433cdf4e19ed6, type: 3}
+    bus: 3
+    volume: 0.3
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 3
+    clips:
+    - {fileID: 8300000, guid: 8d7e6f566e08ed94dbff7019b0012f1c, type: 3}
+    - {fileID: 8300000, guid: d0c98f6be34bd254b8ed6a8615ed70f8, type: 3}
+    bus: 3
+    volume: 0.28
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 4
+    clips:
+    - {fileID: 8300000, guid: a81f559ccfe829c448c40a249b4cf91f, type: 3}
+    bus: 3
+    volume: 0.24
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 5
+    clips:
+    - {fileID: 8300000, guid: 0265bf17a44d82c4c91f125734d033ca, type: 3}
+    bus: 3
+    volume: 0.3
+    pitch: 1
+    cooldown: 0.18
+    voices: 1
+  - cue: 6
+    clips:
+    - {fileID: 8300000, guid: 85c2e8534094405438d4a4ecdbeb2912, type: 3}
+    bus: 2
+    volume: 0.35
+    pitch: 0.8
+    cooldown: 0.055
+    voices: 2
+  - cue: 7
+    clips:
+    - {fileID: 8300000, guid: 5b8b16d0d2207d44c93c858b1062a44b, type: 3}
+    bus: 2
+    volume: 0.2
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 8
+    clips:
+    - {fileID: 8300000, guid: 0519386238b158548a34d1b4d360b69f, type: 3}
+    bus: 2
+    volume: 0.23
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 9
+    clips:
+    - {fileID: 8300000, guid: 3993f7bc08b8997429ea1615905259ab, type: 3}
+    bus: 2
+    volume: 0.3
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 10
+    clips:
+    - {fileID: 8300000, guid: 5ae06faed7002004c99615b7bf3337d0, type: 3}
+    bus: 2
+    volume: 0.3
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 11
+    clips:
+    - {fileID: 8300000, guid: 2f64e953594b6954f8047c27f66e348d, type: 3}
+    bus: 2
+    volume: 0.3
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 12
+    clips:
+    - {fileID: 8300000, guid: 8d7a39447a22a5145a07d9dbb8cce356, type: 3}
+    bus: 2
+    volume: 0.4
+    pitch: 0.78
+    cooldown: 0.055
+    voices: 2
+  - cue: 13
+    clips:
+    - {fileID: 8300000, guid: 521d1c1ee59316e49acf17d556f31f39, type: 3}
+    bus: 2
+    volume: 0.35
+    pitch: 1.15
+    cooldown: 0.055
+    voices: 2
+  - cue: 14
+    clips:
+    - {fileID: 8300000, guid: 6d4624a97634b544fb27266b095aa93e, type: 3}
+    bus: 2
+    volume: 0.52
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 15
+    clips:
+    - {fileID: 8300000, guid: e47abb0091dc9af4f8752b37a70c1834, type: 3}
+    bus: 2
+    volume: 0.28
+    pitch: 1
+    cooldown: 3
+    voices: 1
+  - cue: 16
+    clips:
+    - {fileID: 8300000, guid: fb66e43b1994bed4188e91f4defaf29d, type: 3}
+    bus: 2
+    volume: 0.34
+    pitch: 0.78
+    cooldown: 0.055
+    voices: 2
+  - cue: 17
+    clips:
+    - {fileID: 8300000, guid: 9f31ebeb169d9fb4d9d53f30573c45f5, type: 3}
+    bus: 2
+    volume: 0.45
+    pitch: 0.85
+    cooldown: 0.055
+    voices: 2
+  - cue: 18
+    clips:
+    - {fileID: 8300000, guid: 3cf9bbaa56cb9ed4a9eec0f6b05edb4e, type: 3}
+    bus: 2
+    volume: 0.36
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 19
+    clips:
+    - {fileID: 8300000, guid: 741c5a2ea9f9ea44e80c0179133fb09a, type: 3}
+    bus: 2
+    volume: 0.46
+    pitch: 0.55
+    cooldown: 0.055
+    voices: 2
+  - cue: 20
+    clips:
+    - {fileID: 8300000, guid: c14d4b62e0bb1da459ff9db00bc36e5d, type: 3}
+    bus: 2
+    volume: 0.32
+    pitch: 0.43
+    cooldown: 0.055
+    voices: 2
+  - cue: 21
+    clips:
+    - {fileID: 8300000, guid: c7263ea420905e84192a933ccbceafea, type: 3}
+    bus: 2
+    volume: 0.56
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 22
+    clips:
+    - {fileID: 8300000, guid: 1b7f762249ef86a4aab10dc3cf548d25, type: 3}
+    bus: 2
+    volume: 0.47
+    pitch: 0.63
+    cooldown: 0.055
+    voices: 2
+  - cue: 23
+    clips:
+    - {fileID: 8300000, guid: 59e65e81bb504438bc05de5d89a64b4c, type: 3}
+    - {fileID: 8300000, guid: cd65ee11db0b4f47b88518c5920b656d, type: 3}
+    - {fileID: 8300000, guid: 0028f6bea5034e18ae3c9a084509ace4, type: 3}
+    - {fileID: 8300000, guid: 0a800a7abd8241e395f5375d57833eb7, type: 3}
+    bus: 2
+    volume: 0.31
+    pitch: 1
+    cooldown: 0.08
+    voices: 2
+  - cue: 24
+    clips:
+    - {fileID: 8300000, guid: f5b5667016704187a595839ff6f90ef1, type: 3}
+    - {fileID: 8300000, guid: 4b13563ac4bb444493915cb2179a8cc5, type: 3}
+    - {fileID: 8300000, guid: 72528a1867b44c99b1b995e6d2e24101, type: 3}
+    - {fileID: 8300000, guid: 5d4593422567435ba22c03162e89d267, type: 3}
+    bus: 2
+    volume: 0.36
+    pitch: 1
+    cooldown: 0.08
+    voices: 2
+  - cue: 25
+    clips:
+    - {fileID: 8300000, guid: d79affe1800d6654190bfa3cdd0a7861, type: 3}
+    bus: 2
+    volume: 0.21
+    pitch: 0.7
+    cooldown: 0.055
+    voices: 2
+  - cue: 26
+    clips:
+    - {fileID: 8300000, guid: a3fb926698ae81f4389a11d4d459371d, type: 3}
+    bus: 2
+    volume: 0.25
+    pitch: 0.55
+    cooldown: 0.055
+    voices: 2
+  - cue: 27
+    clips:
+    - {fileID: 8300000, guid: 32913953f49b4883a439e820cb65d7d2, type: 3}
+    - {fileID: 8300000, guid: 1afe07b11b814f5fbe709eb75aa47f5f, type: 3}
+    - {fileID: 8300000, guid: 30e23af14932494e8a8670f48bc9f742, type: 3}
+    - {fileID: 8300000, guid: f910d3f0e6654f3e842721a4727d16fb, type: 3}
+    bus: 2
+    volume: 0.74
+    pitch: 1
+    cooldown: 0
+    voices: 3
+  - cue: 28
+    clips: []
+    bus: 2
+    volume: 0.1
+    pitch: 1
+    cooldown: 0
+    voices: 1
+  - cue: 29
+    clips:
+    - {fileID: 8300000, guid: 66ec7497699f32e428eb8e7d60515c6b, type: 3}
+    bus: 2
+    volume: 0.38
+    pitch: 0.8
+    cooldown: 0.055
+    voices: 2
+  - cue: 30
+    clips:
+    - {fileID: 8300000, guid: 8750a3ff7b8cea74a934f743a834d1c0, type: 3}
+    bus: 2
+    volume: 0.39
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 31
+    clips:
+    - {fileID: 8300000, guid: c7f49df9ba1f25a4f906f8f9d9db7feb, type: 3}
+    bus: 2
+    volume: 0.44
+    pitch: 0.6
+    cooldown: 0.37
+    voices: 1
+  - cue: 32
+    clips:
+    - {fileID: 8300000, guid: 842b76b342ed0504cbbe34e3779a2590, type: 3}
+    bus: 2
+    volume: 0.21
+    pitch: 0.73
+    cooldown: 0.055
+    voices: 2
+  - cue: 33
+    clips:
+    - {fileID: 8300000, guid: a3fb926698ae81f4389a11d4d459371d, type: 3}
+    bus: 2
+    volume: 0.5
+    pitch: 0.67
+    cooldown: 0.055
+    voices: 2
+  - cue: 34
+    clips:
+    - {fileID: 8300000, guid: e800249aa38e060409a81f3e7e4ac357, type: 3}
+    bus: 2
+    volume: 0.48
+    pitch: 0.54
+    cooldown: 0.055
+    voices: 2
+  - cue: 35
+    clips: []
+    bus: 2
+    volume: 0.12
+    pitch: 0.78
+    cooldown: 2.3
+    voices: 1
+  - cue: 36
+    clips: []
+    bus: 2
+    volume: 0.2
+    pitch: 1
+    cooldown: 0.35
+    voices: 2
+  - cue: 37
+    clips: []
+    bus: 2
+    volume: 0.13
+    pitch: 0.95
+    cooldown: 0.48
+    voices: 1
+  - cue: 38
+    clips: []
+    bus: 2
+    volume: 0.51
+    pitch: 1
+    cooldown: 0.045
+    voices: 3
+  - cue: 39
+    clips: []
+    bus: 2
+    volume: 0.34
+    pitch: 0.91
+    cooldown: 0.04
+    voices: 3
+  - cue: 40
+    clips: []
+    bus: 2
+    volume: 0.43
+    pitch: 1
+    cooldown: 0
+    voices: 3
+  - cue: 41
+    clips:
+    - {fileID: 8300000, guid: 96891ea564e5b534e980a232dfa0a697, type: 3}
+    bus: 2
+    volume: 0.6
+    pitch: 0.39
+    cooldown: 0.055
+    voices: 2
+  - cue: 42
+    clips:
+    - {fileID: 8300000, guid: 32da15a5d639b394e9e14e8c7dad3bdf, type: 3}
+    bus: 2
+    volume: 0.49
+    pitch: 0.64
+    cooldown: 0.055
+    voices: 2
+  - cue: 43
+    clips:
+    - {fileID: 8300000, guid: 413a62ae6f73e6248a00aeb8b30f8342, type: 3}
+    bus: 2
+    volume: 0.53
+    pitch: 0.59
+    cooldown: 0.055
+    voices: 2
+  - cue: 44
+    clips:
+    - {fileID: 8300000, guid: 46df669fc79ea1b4983802f15fff2e7e, type: 3}
+    bus: 2
+    volume: 0.2
+    pitch: 1.1
+    cooldown: 0.055
+    voices: 2
+  - cue: 45
+    clips:
+    - {fileID: 8300000, guid: 6a1cf9e88a0121549b29e754eacccc2b, type: 3}
+    bus: 2
+    volume: 0.55
+    pitch: 0.67
+    cooldown: 0.055
+    voices: 2
+  - cue: 46
+    clips:
+    - {fileID: 8300000, guid: f02b9e43f0194f0c957c3cad6d992a0f, type: 3}
+    bus: 2
+    volume: 0.84
+    pitch: 1
+    cooldown: 0.5
+    voices: 1
+  - cue: 47
+    clips:
+    - {fileID: 8300000, guid: f9ebab1cd249447c908fd88af24ab1ae, type: 3}
+    bus: 2
+    volume: 0.83
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 48
+    clips: []
+    bus: 2
+    volume: 0.77
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 49
+    clips:
+    - {fileID: 8300000, guid: 20fadca24ec16ef49b14574c91b89da0, type: 3}
+    bus: 2
+    volume: 0.23
+    pitch: 0.84
+    cooldown: 0.055
+    voices: 2
+  - cue: 50
+    clips:
+    - {fileID: 8300000, guid: f469c6c28095ece4eb0bc70a6fb7f449, type: 3}
+    bus: 2
+    volume: 0.32
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 51
+    clips:
+    - {fileID: 8300000, guid: 413a62ae6f73e6248a00aeb8b30f8342, type: 3}
+    bus: 4
+    volume: 0.12
+    pitch: 0.75
+    cooldown: 0.055
+    voices: 2
+  - cue: 52
+    clips:
+    - {fileID: 8300000, guid: 6dcdac970b5d615458dc64439658975e, type: 3}
+    bus: 2
+    volume: 0.32
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 53
+    clips:
+    - {fileID: 8300000, guid: a664b653892b7c44ead8cbf383c2615b, type: 3}
+    bus: 2
+    volume: 0.26
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 54
+    clips: []
+    bus: 2
+    volume: 0.85
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 55
+    clips:
+    - {fileID: 8300000, guid: e443f817cf684664c96c548bd3a53058, type: 3}
+    - {fileID: 8300000, guid: d39f837e6c4eb464dabde0d2f09af19d, type: 3}
+    bus: 4
+    volume: 0.09
+    pitch: 0.76
+    cooldown: 1
+    voices: 1
+  - cue: 56
+    clips: []
+    bus: 4
+    volume: 0.16
+    pitch: 1
+    cooldown: 0.055
+    voices: 2
+  - cue: 57
+    clips:
+    - {fileID: 8300000, guid: 528f6b4c844341cf9eb8ca41a90747b2, type: 3}
+    bus: 2
+    volume: 0.4
+    pitch: 1
+    cooldown: 0.5
+    voices: 1
+  - cue: 58
+    clips:
+    - {fileID: 8300000, guid: b66631939ea14142ac58813dd62707c5, type: 3}
+    bus: 2
+    volume: 0.22
+    pitch: 1
+    cooldown: 4
+    voices: 1
+  earthquakeFull: {fileID: 8300000, guid: 741f44ab7c1c4976b1c5f07d877a18c4, type: 3}
+  earthquakeLoop: {fileID: 8300000, guid: d8ec8053bb324c248c7af08329930a53, type: 3}
+  monsters:
+  - {fileID: 11400000, guid: 1d8a5194b5cc88340b13959993063e16, type: 2}
+  - {fileID: 11400000, guid: 96d0b5c41eba00340a91cd088e7e07e7, type: 2}
+  - {fileID: 11400000, guid: ab92984e4241e6b4f8fe9c944cc46214, type: 2}
+  - {fileID: 11400000, guid: 333a1b90445908646a7f632714bf98a2, type: 2}
+  - {fileID: 11400000, guid: 679a780ed64f7414aaca293021302736, type: 2}
+  - {fileID: 11400000, guid: 4593327e288d5e34b88ea82c3a633129, type: 2}
+  - {fileID: 11400000, guid: bf66841902dfc554d8471454febc8247, type: 2}
+  mainMenu: {fileID: 0}
+  houseInterior: {fileID: 0}
+  combat: {fileID: 0}
+  bossBattle: {fileID: 0}
+  victory: {fileID: 0}
+  gameOver: {fileID: 0}
+  indoorLoop: {fileID: 0}
+  outdoorLoop: {fileID: 0}
+  televisionLoop: {fileID: 0}
+  fade: 0.85

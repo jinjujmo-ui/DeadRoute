@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8714cffc231504c468e7716d5c20278b, type: 3}
+  m_Name: Goleling_Evolved
+  m_EditorClassIdentifier: Assembly-CSharp::DeadRoute.MonsterAudioProfile
+  monster: {fileID: 11400000, guid: 67754fe38197bbe4fa40ef5c57a9f270, type: 2}
+  idleClips:
+  - {fileID: 8300000, guid: d4a72d0043adab04ab8bac337944dc53, type: 3}
+  - {fileID: 8300000, guid: 51f6835bbae4efc4c9d78929131c624b, type: 3}
+  alertClips:
+  - {fileID: 8300000, guid: ea2ce543acca1854eac815a23e831088, type: 3}
+  - {fileID: 8300000, guid: adb9a06ab893d9d48889d3e9cdcb2355, type: 3}
+  chaseClips:
+  - {fileID: 8300000, guid: d79affe1800d6654190bfa3cdd0a7861, type: 3}
+  - {fileID: 8300000, guid: e21a627d70a04684f9b8aa8ee926d4c4, type: 3}
+  attackClips:
+  - {fileID: 8300000, guid: 96891ea564e5b534e980a232dfa0a697, type: 3}
+  - {fileID: 8300000, guid: ed37e8bc97a0f3242bdb67f91ee8ae72, type: 3}
+  hitClips:
+  - {fileID: 8300000, guid: fe1a52916c4647c4c9d67221e44afd26, type: 3}
+  - {fileID: 8300000, guid: 8833dcfa247e76748b9d228a9c6006de, type: 3}
+  deathClips:
+  - {fileID: 8300000, guid: 1b7f762249ef86a4aab10dc3cf548d25, type: 3}
+  - {fileID: 8300000, guid: 72e4c8b2964698d43be3e7b118d34db9, type: 3}
+  pitch: 0.51
+  volume: 1

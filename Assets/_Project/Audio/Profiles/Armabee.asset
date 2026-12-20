@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8714cffc231504c468e7716d5c20278b, type: 3}
+  m_Name: Armabee
+  m_EditorClassIdentifier: Assembly-CSharp::DeadRoute.MonsterAudioProfile
+  monster: {fileID: 11400000, guid: 3ff032a1887aa00448e8ba4323f64aed, type: 2}
+  idleClips:
+  - {fileID: 8300000, guid: d4a72d0043adab04ab8bac337944dc53, type: 3}
+  - {fileID: 8300000, guid: 51f6835bbae4efc4c9d78929131c624b, type: 3}
+  alertClips:
+  - {fileID: 8300000, guid: fb66e43b1994bed4188e91f4defaf29d, type: 3}
+  - {fileID: 8300000, guid: adb9a06ab893d9d48889d3e9cdcb2355, type: 3}
+  chaseClips:
+  - {fileID: 8300000, guid: d79affe1800d6654190bfa3cdd0a7861, type: 3}
+  - {fileID: 8300000, guid: e21a627d70a04684f9b8aa8ee926d4c4, type: 3}
+  attackClips:
+  - {fileID: 8300000, guid: 306c4619ea424ad2a793dde982c2c8a2, type: 3}
+  - {fileID: 8300000, guid: 7b18ff8650174d9f97cb838beb846ba2, type: 3}
+  - {fileID: 8300000, guid: f735d6a90be747beb467ce93edbc9736, type: 3}
+  - {fileID: 8300000, guid: 1b756bb0bae146afb20c920b3beb514b, type: 3}
+  - {fileID: 8300000, guid: 4b57a058124f4dd8924d8a4653ffee92, type: 3}
+  hitClips:
+  - {fileID: 8300000, guid: fe1a52916c4647c4c9d67221e44afd26, type: 3}
+  - {fileID: 8300000, guid: 8833dcfa247e76748b9d228a9c6006de, type: 3}
+  deathClips:
+  - {fileID: 8300000, guid: d6a09bf29bfa48a49218abcfa214fb56, type: 3}
+  - {fileID: 8300000, guid: a07eb67ac883411a88247ba731a3cd25, type: 3}
+  - {fileID: 8300000, guid: 16122bee2c88428585cd9ebbd123bb43, type: 3}
+  - {fileID: 8300000, guid: d1df357ae6fd4de79abe975c5c2f5a92, type: 3}
+  pitch: 1.4
+  volume: 1

@@ -1,0 +1,9 @@
+﻿Dead Route — Earthquake
+Epic Rumble by qubodup / Freesound
+https://freesound.org/people/qubodup/sounds/238994/
+CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Freesound HQ MP3 preview converted to 48 kHz stereo 16-bit PCM WAV, peak adjusted.
+Full — 전체 길이
+Short — 4초 발췌, 페이드 인/아웃
+Loop — 12초 반복용, 2초 크로스페이드. Unity Audio Source에서 Loop 켜기.
+세 파일 모두 같은 음원에서 편집했습니다.

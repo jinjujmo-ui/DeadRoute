@@ -1,0 +1,789 @@
+{
+  "events": [
+    {
+      "id": "day1",
+      "lines": [
+        {
+          "actor": "정부 방송",
+          "mood": "Serious",
+          "text": "현재 미확인 생명체에 의해 점령된 제7격리구역에 대한 모든 민간 구조 작전이 중단되었습니다."
+        },
+        {
+          "actor": "정부 방송",
+          "mood": "Serious",
+          "text": "정부는 사태 확산을 막기 위해 7일 차 18시, 해당 구역에 대한 대규모 공습을 실시할 예정입니다."
+        },
+        {
+          "actor": "정부 방송",
+          "mood": "Serious",
+          "text": "잔류 주민 여러분께서는 안전을 확보하시기 바랍니다."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "……응?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "잠깐만. 제7격리구역?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "여기가 제7격리구역인데?"
+        },
+        {
+          "actor": "정부 방송",
+          "mood": "Serious",
+          "text": "본 방송은 반복되지 않습니다. 이상."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "아니! 반복 좀 해 줘!"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "구조도 안 하고 폭격부터 한다고?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "…일단 밖이 어떤 상황인지 봐야겠는데."
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "어어, 진짜 있네?! 저게 그 외계인?!"
+        }
+      ]
+    },
+    {
+      "id": "hit",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Happy",
+          "text": "됐다! 이 정도면 나도 제법… 아, 또 온다!"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "이건 뭐지?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "돌인가? 금속인가? 아니면 외계인 전용 과자인가?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "뭔진 모르겠지만 일단 챙겨두자."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "쓸모없으면… 뭐, 기념품이지."
+        },
+        {
+          "actor": "시스템",
+          "mood": "Neutral",
+          "text": "외계 부산물 발견. 사용처는 아직 밝혀지지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Tired",
+          "text": "첫날부터 이 난리라니… 앞으로 엿새나 남았다고?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Tired",
+          "text": "일단 오늘은 살아남았네."
+        }
+      ]
+    },
+    {
+      "id": "knock",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Worried",
+          "text": "이번엔 또 뭐야… 외계인이 노크도 하나?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "사람이거든?! 문 좀 열어 줘! 밖에 이상한 놈들이 돌아다닌다고!"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "…사람이라는 증거는?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Serious",
+          "text": "외계인이면 내가 굳이 노크를 하겠냐?!"
+        }
+      ]
+    },
+    {
+      "id": "day2",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Happy",
+          "text": "오, 살아 있는 사람 발견! 반갑다. 난 렌치라고 해. 정비공이지."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "남의 집에 들어오자마자 자기소개부터 하는 사람은 처음 보네."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Confused",
+          "text": "근데 너, 저기 쌓아둔 반짝이는 물건은 뭐야?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "외계인이 떨어뜨린 건데. 설마 알아?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Happy",
+          "text": "당연하지. 저거 가공하면 방호 소재로도 쓸 수 있고, 장비 개조에도 써먹을 수 있어."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "뭐? 저 끈적한 돌멩이로?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "그래. 물론 공짜는 아니고."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Serious",
+          "text": "…이런 세상에도 공짜는 없구나."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "내가 작업할 시간이 하루에 한 번밖에 안 나. 필요한 작업을 골라. 재료만 있으면 해 줄게."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Happy",
+          "text": "탄약 보충, 총기 위력 강화, 치료, 집 보강 중 하나야. 전투가 끝나면 찾아와!"
+        }
+      ]
+    },
+    {
+      "id": "after2",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "오, 살아 돌아왔네? 자, 오늘은 뭘 손볼까?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "선택지가 네 개라고? 하루에 하나밖에 못 한다며?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "응. 잘 골라. 내 손은 두 개뿐이니까."
+        }
+      ]
+    },
+    {
+      "id": "done2",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "좋아, 오늘 작업 끝! 내일도 살아서 와."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "마지막 말이 좀 불길한데."
+        }
+      ]
+    },
+    {
+      "id": "day3",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "그런데 외계인이 그렇게 많이 나오는데, 부산물은 왜 항상 부족한 거야?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "그게 바로 자원 관리라는 거지."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "그냥 부자 되고 싶은 거 아니야?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "나는 종말 속에서도 정직하게 일하는 기술자거든."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "어제 내 부산물 절반을 가져갔으면서?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "…다음 질문."
+        }
+      ]
+    },
+    {
+      "id": "after3",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "외계인이 점점 많아지고 있어. 다음부턴 더 힘들어질 거야."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "장비를 강화할지, 집을 보강할지 잘 판단해."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "내가 튼튼해지는 게 먼저냐, 집이 튼튼해지는 게 먼저냐…"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "이상하게 현실적인 고민이네."
+        }
+      ]
+    },
+    {
+      "id": "day4",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "으악! 뭐야, 지진?!"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "아니. 밤새 외계인들이 건물을 건드린 모양인데?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "왜 그렇게 침착해?! 여기 무너지면 우리 둘 다 끝이라고!"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "그래서 내가 집을 강화하라고 했잖아."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "…그러고 보니 그랬지."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "폭격도 문제지만, 그 전에 집이 버틸 수 있는 상태인지부터 봐야 해."
+        }
+      ]
+    },
+    {
+      "id": "after4",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "오늘은 꽤 힘들었나 보네."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Tired",
+          "text": "외계인들이 단체 관광이라도 온 줄 알았어."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "내일은 더 많아질 수도 있어."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "실화냐..."
+        }
+      ]
+    },
+    {
+      "id": "day5",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Confused",
+          "text": "음? 이건 또 무슨 신호지?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "뭐야? 구조 신호야?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "아니. 외계 생명체들이 주고받는 신호 같아. 그런데 이상하네…"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "왜? 또 뭔가 오고 있어?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "응. 일반 개체보다 훨씬 강한 반응이 하나 잡혀."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Worried",
+          "text": "아니, 아직도 더 센 놈이 남아 있다고?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "확실한 건 아니야. 일단 오늘부터 조심하는 게 좋겠어."
+        }
+      ]
+    },
+    {
+      "id": "after5",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Tired",
+          "text": "하아… 오늘은 진짜 힘들었다."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Serious",
+          "text": "내일은 준비를 더 철저히 해야겠어. 그 강한 신호가 점점 가까워지고 있어."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "그냥 지나가면 안 되나?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "그럴 가능성은… 낮아."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "좋아. 기대는 안 했어."
+        }
+      ]
+    },
+    {
+      "id": "day6",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Serious",
+          "text": "좋은 소식과 나쁜 소식이 있어."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "좋은 소식부터."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "집을 폭격에서 버틸 만큼 튼튼하게 만들 방법을 찾았어."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Happy",
+          "text": "진짜?! 드디어 희망이 생겼네!"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "근데 마지막 보강에 필요한 재료가 하나 부족해."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "…역시."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "일반 외계인 부산물로는 안 돼. 훨씬 밀도가 높은 특수 코어가 필요해."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "그건 어디서 구하는데?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "지난번에 탐지한 상위 개체. 그놈에게서 얻을 수 있을 거야."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "잠깐만. 그럼 그걸 잡아야 한다는 거야?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "정답!"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "왜 정답인데 하나도 안 기쁘지?!"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "그 개체가 내일쯤 이 근처에 도착할 거야. 오늘이 마지막 준비 기회라고 생각해."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Serious",
+          "text": "하… 알겠어. 여기까지 왔는데 도망갈 곳도 없으니까."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Serious",
+          "text": "일반 보강을 안 했다면 오늘 외피 6개로 벽부터 보강해 둬."
+        }
+      ]
+    },
+    {
+      "id": "after6",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "자, 마지막 정비 시간이야."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "내일은 평소처럼 여러 놈이 몰려오는 게 아니라, 아주 커다란 놈 하나를 상대하게 될 거야."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "하나면 더 쉬운 거 아니야?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "…너 진짜 그렇게 생각해?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "아니. 그냥 그렇게 믿고 싶었어."
+        }
+      ]
+    },
+    {
+      "id": "done6",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "좋아. 이걸로 준비는 끝났어."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Worried",
+          "text": "뭐, 어떻게든 되겠지?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "그 말 하는 사람들 보통 안 좋은 일을 겪던데."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "제발 조용히 좀 해!"
+        }
+      ]
+    },
+    {
+      "id": "day7",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Worried",
+          "text": "왔어."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "뭐가?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "어제 말한 그 상위 개체."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "…오늘이었지, 참."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "오늘 오후 6시에 폭격이 시작돼. 그 전에 코어를 확보해야 해."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "뭐야, 시간제한까지 있어?!"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "게임 같지?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "하나도 안 즐거워!"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "저놈이야! 저 개체의 코어만 확보하면 최종 보강을 완성할 수 있어!"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "저게 외계인이라고?! 왜 혼자 덩치가 저렇게 큰 건데?!"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "일반 개체보다 강할 거야. 조심해!"
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Tired",
+          "text": "하아… 진짜 끝난 거지?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "코어 반응 확인! 빨리 집으로 돌아와!"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "마지막 날인데 좀 쉬면 안 되나…"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "폭격까지 얼마 안 남았다고!"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "알았어! 간다고!"
+        }
+      ]
+    },
+    {
+      "id": "upgrade",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Serious",
+          "text": "좋아. 이거면 마지막 보강이 가능해!"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "그럼 이제 진짜 안전한 거지?"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "최대한 안전하게 만드는 거지. 절대 안전하다는 뜻은 아니고."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "…그 말을 꼭 지금 해야 해?"
+        }
+      ]
+    },
+    {
+      "id": "bomb",
+      "lines": [
+        {
+          "actor": "정부 방송",
+          "mood": "Serious",
+          "text": "제7격리구역 공습 작전이 개시되었습니다."
+        },
+        {
+          "actor": "정부 방송",
+          "mood": "Serious",
+          "text": "구역 내 모든 통신은 잠시 후 차단됩니다."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Worried",
+          "text": "진짜 시작하네…"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "괜찮아. 우리가 할 수 있는 건 다 했어."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Neutral",
+          "text": "좋아… 제발 버텨라, 우리 집아!"
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "lines": [
+        {
+          "actor": "플레이어",
+          "mood": "Happy",
+          "text": "……살았어?"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Surprised",
+          "text": "우리 진짜 살아남은 거야?!"
+        },
+        {
+          "actor": "렌치",
+          "mood": "Happy",
+          "text": "당연하지. 누가 고친 집인데."
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Happy",
+          "text": "그럼 다음엔 방음도 좀 해 줘. 폭격 소리 너무 시끄럽더라."
+        },
+        {
+          "actor": "렌치",
+          "mood": "Surprised",
+          "text": "방금 살아남고 첫 번째 불만이 그거야?!"
+        }
+      ]
+    },
+    {
+      "id": "loss",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Worried",
+          "text": "잠깐, 보강 수치가…!"
+        },
+        {
+          "actor": "플레이어",
+          "mood": "Confused",
+          "text": "아니, 이거 설계 계산 제대로 한 거 맞아?!"
+        }
+      ]
+    },
+    {
+      "id": "done",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Happy",
+          "text": "좋아, 오늘 작업은 끝! 내일을 위해 푹 쉬어."
+        }
+      ]
+    },
+    {
+      "id": "skip",
+      "lines": [
+        {
+          "actor": "렌치",
+          "mood": "Neutral",
+          "text": "오늘은 재료를 아껴 두자. 이제 좀 쉬어."
+        }
+      ]
+    },
+    {
+      "id": "installed",
+      "lines": [
+        {
+          "actor": "시스템",
+          "mood": "Happy",
+          "text": "특수 코어 장착 완료. 최종 거점 보강을 마쳤습니다."
+        }
+      ]
+    }
+  ]
+}
